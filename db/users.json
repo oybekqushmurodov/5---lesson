@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "email": "o584589@gmail.com",
+        "username": "oybek",
+        "createdAt": "1/5/2026"
+    },
+    {
+        "id": 2,
+        "email": "o584589@gmail.com",
+        "username": "Samandar",
+        "createdAt": "1/5/2026"
+    },
+    {
+        "id": 3,
+        "email": "o584589@gmail.com",
+        "username": "Samandar",
+        "createdAt": "1/5/2026"
+    },
+    {
+        "id": 4,
+        "email": "o584589@gmail.com",
+        "username": "Samandar",
+        "password": "123",
+        "createdAt": "1/5/2026"
+    },
+    {
+        "id": 1,
+        "email": "o584589@gmail.com",
+        "createdAt": "1/6/2026"
+    }
+]
